@@ -1,0 +1,23 @@
+{
+  "name": "The System",
+  "short_name": "The System",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#050e20",
+  "theme_color": "#050e20",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "description": "Your quests, skills and progress on this device."
+}
