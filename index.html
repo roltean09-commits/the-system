@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; connect-src 'none'; object-src 'none'; form-action 'none'; frame-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self'; script-src-attr 'none'; style-src 'self'; style-src-attr 'none'; img-src 'self' data:; media-src 'self' blob:; worker-src 'self'; manifest-src 'self'; connect-src 'none'; object-src 'none'; form-action 'none'; frame-src 'none'">
   <meta name="robots" content="noindex, nofollow, noarchive">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#050e20">
@@ -16,8 +16,8 @@
   <link rel="icon" href="./icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./icon-180.png">
   <link rel="manifest" href="./manifest.webmanifest">
-<link rel="stylesheet" href="./look-5e3e2e3b8c41ad0f.css" integrity="sha256-Xj4uO4xBrQ8tRmRShMx42+igj4P0cNIEzqNOCeUYY3w=">
-  <script defer src="./app-7f95e2162ccf6b78.js" integrity="sha256-f5XiFizPa3gX2QjUK/ACtPBMJCmfOU/cl5hI0o/ttVg="></script>
+<link rel="stylesheet" href="./look-44d3d1ecd0fc124b.css" integrity="sha256-RNPR7ND8EktHC5NLuE23kiqTC5p8V/poycBDBr+0XTA=">
+  <script defer src="./app-df4dd3a303b8002f.js" integrity="sha256-303TowO4AC+p1B+9JxnBYYIusvnxGj/EfEj3ri1ICWE="></script>
 </head>
 <body>
   <div id="frame">
@@ -30,7 +30,7 @@
         <noscript>Turn on JavaScript to open your board.</noscript>
       </main>
       <div id="position" aria-hidden="true" hidden></div>
-      <div id="notice" hidden></div>
+      <div id="notice" role="region" aria-label="Recent action" hidden></div>
       <div id="warning" role="alert" hidden></div>
       <footer hidden>
         <form id="ask" autocomplete="off" method="post">
@@ -42,7 +42,7 @@
           <div class="compose">
             <span class="ask-spark" aria-hidden="true"></span>
             <span class="ask-short" aria-hidden="true">Ask…</span>
-            <textarea id="prompt" aria-describedby="planner remaining" rows="1" autocomplete="off" maxlength="900" required placeholder="Ask or add a goal…" enterkeyhint="send"></textarea>
+            <textarea id="prompt" aria-describedby="planner remaining" rows="1" autocomplete="off" maxlength="900" required placeholder="Ask or add a quest…" enterkeyhint="send"></textarea>
             <button type="submit" id="send" aria-label="Send" disabled></button>
           </div>
         </form>
